@@ -1,0 +1,15 @@
+# .NET build artifacts
+bin/
+obj/
+
+# Runtime data and logs (created on first run, FR009)
+data/
+logs/
+
+# IDE / Editor files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.cache
